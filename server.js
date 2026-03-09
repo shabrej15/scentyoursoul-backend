@@ -99,7 +99,7 @@ app.use("/api/staff", require("./routes/staff.routes"));
 /* ================= HEALTH CHECK ================= */
 
 app.get("/", (req, res) => {
-  res.json({ status: "ok", message: "SYS CRM Backend Running" });
+  res.json({ status: "ok", message: "SYS CRM Backend Running by SHAB" });
 });
 
 /* ================= GLOBAL ERROR HANDLER ================= */
