@@ -1,0 +1,9 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Admin",
+    "email": "admin@scentyoursoul.in",
+    "passwordHash": "$2b$10$2LA6SHXjKJNUOk9aZHSmOe4lOfCaR4UhiM3oRUBMjPEQZ8DXq3xCC",
+    "role": "admin"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1771434684699,
+    "orderId": "SYS-01-18022026-01-110",
+    "customerName": "Vishal",
+    "customerPhone": "1234567890",
+    "customerEmail": "vishal@example.com",
+    "customerType": "NC",
+    "products": [
+      {
+        "id": 1771434636336,
+        "name": "Test1",
+        "sku": "SYS-2-EX-01",
+        "collection": "Exclusive Perfume",
+        "price": 100,
+        "quantity": 1
+      }
+    ],
+    "paymentMode": "Cash",
+    "paidAmount": 100,
+    "remainingAmount": 0,
+    "subtotal": 100,
+    "discount": "0",
+    "finalTotal": 100,
+    "status": "Paid",
+    "remark": "Okay",
+    "orderDate": "2/18/2026",
+    "createdTime": "8:11:24 PM"
+  }
+]
